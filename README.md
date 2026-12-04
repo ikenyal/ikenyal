@@ -1,6 +1,6 @@
 ## Hi, I'm Kento Ikeda (ikenyal)
 
-Engineering leader in Japan. I lead platform teams, build AI agents on AWS, contribute to [CDK Blocks](https://github.com/aws/cdk-blocks), [Strands Agents](https://github.com/strands-agents) and [AWS Amplify Gen 3](https://github.com/aws-amplifygen3/amplifygen3), and spend weekends on hackathons.
+Engineering leader in Japan. I lead platform teams, build AI agents on AWS, contribute to [CDK Blocks](https://github.com/aws/cdk-blocks), [Strands Agents](https://github.com/strands-agents) and [AWS Amplify Gen 3](https://github.com/aws-amplifygen3/amplifygen3), and spend weekends on hackathons and build challenges.
 
 `Engineering Management` `Platform Engineering` `SRE` `QA` `Security` `AWS` `AI Agents`
 
@@ -13,7 +13,7 @@ Engineering leader in Japan. I lead platform teams, build AI agents on AWS, cont
 
 [Zenn](https://zenn.dev/ikenyal) · [dev.to](https://dev.to/ikenyal) · [X](https://x.com/ikenyal) · [LinkedIn](https://www.linkedin.com/in/ikenyal/)
 
-### Hackathon gallery
+### Hackathons & build challenges
 
 <sub><!-- HACKATHON_COUNT:START -->11 projects so far.<!-- HACKATHON_COUNT:END --> Click a thumbnail to watch the demo video.</sub>
 
