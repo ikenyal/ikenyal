@@ -81,7 +81,8 @@ def card(item: dict) -> str:
         award = esc(item["award"])
         if item.get("award_url"):
             award = f'<a href="{esc(item["award_url"])}">{award}</a>'
-        lines.append(f"<sub>🏆 {award}</sub><br>")
+        icon = item.get("award_icon") or "🏆"
+        lines.append(f"<sub>{icon} {award}</sub><br>")
 
     links = []
     for key, label in LINK_LABELS:

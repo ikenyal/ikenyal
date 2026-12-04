@@ -15,7 +15,7 @@ Engineering leader in Japan. I lead platform teams, build AI agents on AWS, cont
 
 ### Hackathon gallery
 
-<sub><!-- HACKATHON_COUNT:START -->10 projects so far.<!-- HACKATHON_COUNT:END --> Click a thumbnail to watch the demo video.</sub>
+<sub><!-- HACKATHON_COUNT:START -->11 projects so far.<!-- HACKATHON_COUNT:END --> Click a thumbnail to watch the demo video.</sub>
 
 <!-- HACKATHONS:START -->
 <table>
@@ -91,13 +91,20 @@ Two agents settle the routine agreements. Humans countersign only the ones that 
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/ikenyal/ctxpack"><img src="assets/ctxpack.svg" width="100%" alt="ctxpack"></a><br>
+<b><a href="https://github.com/ikenyal/ctxpack">ctxpack</a></b><br>
+<sub>Kiro University Challenge 2026: Final · 2026-10</sub><br>
+Picks which files an AI agent loads within a token budget. A bigger budget never drops a picked file.<br>
+<sub>🎓 <a href="https://kiro.dev/2026/university/winners/">Completed the challenge — listed in the graduating class</a></sub><br>
+<sub><a href="https://github.com/ikenyal/ctxpack">Repo</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://builder.aws.com/project/3JYtSJfGnxyg7FN1WvHhaBfMeEE/firsthand-the-cli-said-yes-the-api-said-no"><img src="assets/firsthand.svg" width="100%" alt="Firsthand"></a><br>
 <b><a href="https://builder.aws.com/project/3JYtSJfGnxyg7FN1WvHhaBfMeEE/firsthand-the-cli-said-yes-the-api-said-no">Firsthand</a></b><br>
 <sub>AWS Builder Center: Zero to Shipped · 2026-09</sub><br>
 The CLI said yes, the API said no.<br>
 <sub><a href="https://builder.aws.com/project/3JYtSJfGnxyg7FN1WvHhaBfMeEE/firsthand-the-cli-said-yes-the-api-said-no">Builder Center</a></sub>
 </td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>

@@ -9,6 +9,7 @@
 #   result   (optional) e.g. "🏆 Top 5". Leave empty while judging or when not placed
 #   youtube  (optional) video ID — also used as the thumbnail
 #   image    (optional) thumbnail path/URL when there is no video
+#   award / award_url / award_icon   (optional) recognition line; icon defaults to 🏆
 #   repo / demo / devpost / project / article   (optional) links
 
 - name: Standby, reviewed
@@ -91,6 +92,16 @@
   youtube: 24JUh9kNzmo
   repo: https://github.com/ikenyal/countersign
   project: https://builder.aws.com/project/3KoFdx3v9KsrgiT719i93lqIVwn/countersign-agents-settle-the-routine-agreements-humans-sign-only-the-ones-that-matter
+
+- name: ctxpack
+  tagline: Picks which files an AI agent loads within a token budget. A bigger budget never drops a picked file.
+  event: "Kiro University Challenge 2026: Final"
+  date: 2026-10
+  image: assets/ctxpack.svg
+  repo: https://github.com/ikenyal/ctxpack
+  award_icon: "🎓"
+  award: Completed the challenge — listed in the graduating class
+  award_url: https://kiro.dev/2026/university/winners/
 
 - name: Firsthand
   tagline: The CLI said yes, the API said no.
