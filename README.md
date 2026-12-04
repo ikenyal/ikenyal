@@ -8,6 +8,7 @@ Engineering leader in Japan. I lead platform teams, build AI agents on AWS, cont
 - **Founder & Representative Member** of BrightFlow LLC — technical advisory and product development
 - **CTO** at a startup
 - AWS Community Builder (Dev Tools) / AWS User Group Leader (Amplify Japan User Group)
+- Writing: featured in the [AWS Community Builders Spotlight 5 Timers Club](https://builder.aws.com/content/3LNcxTzUzLsLtXG2fMA3sktUZCM/aws-cb-5); Tier 1 (top 10 of 130) in the [CB Speed Run 2](https://builder.aws.com/content/3Mc0aUdLmACiQSYCYfRCBaxkm4Y/aws-community-builders-speed-run-2-winners) writing contest
 - Board Director at NPO CancerWith / Volunteer staff at the Japan CTO Association
 - Previously: set up a CTO office and a CISO office (CSIRT); engineer and engineering manager at a major Japanese internet company
 
