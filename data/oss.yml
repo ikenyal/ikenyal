@@ -20,6 +20,7 @@ highlight:
   - aws/cdk-blocks
   - strands-agents/harness-sdk
   - strands-agents/shell
+  - aws-amplifygen3/amplifygen3
   - aws-amplify-jp/awesome-aws-amplify-ja
 
 max_repos: 12
