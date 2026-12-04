@@ -33,6 +33,7 @@ LINK_LABELS = [
     ("repo", "Repo"),
     ("demo", "Demo"),
     ("youtube", "Video"),
+    ("video", "Video"),
     ("devpost", "Devpost"),
     ("project", "Builder Center"),
     ("article", "Article"),
@@ -65,7 +66,7 @@ def card(item: dict) -> str:
         else None
     )
     main_link = item.get("repo") or item.get("project") or item.get("devpost")
-    watch = video_url(item["youtube"]) if item.get("youtube") else main_link
+    watch = video_url(item["youtube"]) if item.get("youtube") else (item.get("video") or main_link)
 
     lines = []
     if thumb:

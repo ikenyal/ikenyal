@@ -91,12 +91,12 @@ Two agents settle the routine agreements. Humans countersign only the ones that 
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/ikenyal/ctxpack"><img src="assets/ctxpack.svg" width="100%" alt="ctxpack"></a><br>
+<a href="https://github.com/user-attachments/assets/92164e01-4900-41c5-9e3d-b172938489fb"><img src="assets/ctxpack.svg" width="100%" alt="ctxpack"></a><br>
 <b><a href="https://github.com/ikenyal/ctxpack">ctxpack</a></b><br>
 <sub>Kiro University Challenge 2026: Final · 2026-10</sub><br>
 Picks which files an AI agent loads within a token budget. A bigger budget never drops a picked file.<br>
 <sub>🎓 <a href="https://kiro.dev/2026/university/winners/">Completed the challenge — listed in the graduating class</a></sub><br>
-<sub><a href="https://github.com/ikenyal/ctxpack">Repo</a></sub>
+<sub><a href="https://github.com/ikenyal/ctxpack">Repo</a> · <a href="https://github.com/user-attachments/assets/92164e01-4900-41c5-9e3d-b172938489fb">Video</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://builder.aws.com/project/3JYtSJfGnxyg7FN1WvHhaBfMeEE/firsthand-the-cli-said-yes-the-api-said-no"><img src="assets/firsthand.svg" width="100%" alt="Firsthand"></a><br>
