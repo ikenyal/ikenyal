@@ -37,7 +37,7 @@ One friendly lie sent a prompt-only agent into production. Rules enforced outsid
 </td>
 <td width="33%" valign="top">
 <a href="https://youtu.be/xcE3E--qAE0"><img src="https://img.youtube.com/vi/xcE3E--qAE0/mqdefault.jpg" width="100%" alt="Standby"></a><br>
-<b><a href="https://github.com/ikenyal/standby">Standby</a></b><br>
+<b><a href="https://github.com/ikenyal/standby">Standby</a></b> &nbsp;🏆 5th place<br>
 <sub>AWS Builder Center Weekend Challenge: No Pipeline, No Problem · 2026-11</sub><br>
 The waitlist that lives in your calendar — seats move with calendar RSVPs.<br>
 <sub><a href="https://github.com/ikenyal/standby">Repo</a> · <a href="https://youtu.be/xcE3E--qAE0">Video</a> · <a href="https://builder.aws.com/project/3M4qv613iRXJUDPp40hxylRIoEe/standby-the-waitlist-that-lives-in-your-calendar">Builder Center</a></sub>
