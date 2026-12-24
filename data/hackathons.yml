@@ -13,6 +13,15 @@
 #   award / award_url / award_icon   (optional) recognition line; icon defaults to 🏆
 #   repo / demo / devpost / project / article   (optional) links
 
+- name: Nobody in Particular
+  tagline: Removing your name isn't anonymity. A whistleblowing desk that counts how many coworkers your report points to and suggests safer wording.
+  event: "AWS Builder Center: Amplify Your Ideas"
+  date: 2026-12
+  youtube: 3t43KJnEGWw
+  repo: https://github.com/ikenyal/nobody-in-particular
+  demo: https://nobody-in-particular.amplify.app/try?tour=1
+  project: https://builder.aws.com/project/3NrL4CnFpIsu4OKNNNnTXWTpkX8/nobody-in-particular-removing-your-name-isnt-anonymity
+
 - name: Standby, reviewed
   tagline: The Well-Architected Review skill found seats that could go to nobody. One fix, proven on the live stack (10 of 10 empty → 0).
   event: "AWS Builder Center: Let the Agent Review you"
