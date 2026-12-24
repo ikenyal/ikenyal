@@ -16,11 +16,18 @@ Engineering leader in Japan. I lead platform teams, build AI agents on AWS, cont
 
 ### Hackathons & build challenges
 
-<sub><!-- HACKATHON_COUNT:START -->11 projects so far.<!-- HACKATHON_COUNT:END --> Click a thumbnail to watch the demo video.</sub>
+<sub><!-- HACKATHON_COUNT:START -->12 projects so far.<!-- HACKATHON_COUNT:END --> Click a thumbnail to watch the demo video.</sub>
 
 <!-- HACKATHONS:START -->
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://youtu.be/3t43KJnEGWw"><img src="https://img.youtube.com/vi/3t43KJnEGWw/mqdefault.jpg" width="100%" alt="Nobody in Particular"></a><br>
+<b><a href="https://github.com/ikenyal/nobody-in-particular">Nobody in Particular</a></b><br>
+<sub>AWS Builder Center: Amplify Your Ideas · 2026-12</sub><br>
+Removing your name isn&#x27;t anonymity. A whistleblowing desk that counts how many coworkers your report points to and suggests safer wording.<br>
+<sub><a href="https://github.com/ikenyal/nobody-in-particular">Repo</a> · <a href="https://nobody-in-particular.amplify.app/try?tour=1">Demo</a> · <a href="https://youtu.be/3t43KJnEGWw">Video</a> · <a href="https://builder.aws.com/project/3NrL4CnFpIsu4OKNNNnTXWTpkX8/nobody-in-particular-removing-your-name-isnt-anonymity">Builder Center</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://youtu.be/506DQ_KeT9s"><img src="https://img.youtube.com/vi/506DQ_KeT9s/mqdefault.jpg" width="100%" alt="Standby, reviewed"></a><br>
 <b><a href="https://github.com/ikenyal/standby/tree/fix/h2-seat-recovery">Standby, reviewed</a></b><br>
@@ -35,6 +42,8 @@ The Well-Architected Review skill found seats that could go to nobody. One fix, 
 One friendly lie sent a prompt-only agent into production. Rules enforced outside the model held every run.<br>
 <sub><a href="https://github.com/ikenyal/ready-for-midnight-patch">Repo</a> · <a href="https://builder.aws.com/project/3MXnnqpCRIUt95dgUf2mDzCP86W/ready-for-the-midnight-patch-one-friendly-lie-sent-my-prompt-only-agent-into-production-layered-rules-held-18-out-of-18">Builder Center</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://youtu.be/xcE3E--qAE0"><img src="https://img.youtube.com/vi/xcE3E--qAE0/mqdefault.jpg" width="100%" alt="Standby"></a><br>
 <b><a href="https://github.com/ikenyal/standby">Standby</a></b> &nbsp;🏆 Top 10<br>
@@ -42,8 +51,6 @@ One friendly lie sent a prompt-only agent into production. Rules enforced outsid
 The waitlist that lives in your calendar — seats move with calendar RSVPs.<br>
 <sub><a href="https://github.com/ikenyal/standby">Repo</a> · <a href="https://youtu.be/xcE3E--qAE0">Video</a> · <a href="https://builder.aws.com/project/3M4qv613iRXJUDPp40hxylRIoEe/standby-the-waitlist-that-lives-in-your-calendar">Builder Center</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://youtu.be/H2C7ndx9C8c"><img src="https://img.youtube.com/vi/H2C7ndx9C8c/mqdefault.jpg" width="100%" alt="spec-lantern"></a><br>
 <b><a href="https://github.com/ikenyal/spec-lantern">spec-lantern</a></b><br>
@@ -58,6 +65,8 @@ Don&#x27;t trust the comment. Test it. A Kiro Power that executes the claims com
 An AI apprentice that inherits the unwritten etiquette of business, one correction at a time.<br>
 <sub><a href="https://github.com/ikenyal/kokoroe">Repo</a> · <a href="https://kokoroe.xzan0gz3dgpb8.ap-northeast-1.cs.amazonlightsail.com/">Demo</a> · <a href="https://youtu.be/g-c1zFYKtQg">Video</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://youtu.be/vdDsHZdrnAI"><img src="https://img.youtube.com/vi/vdDsHZdrnAI/mqdefault.jpg" width="100%" alt="Brownout"></a><br>
 <b><a href="https://github.com/ikenyal/brownout">Brownout</a></b><br>
@@ -66,8 +75,6 @@ When disaster strikes, a city website should get lighter, not go down.<br>
 <sub>🏆 <a href="https://builder.aws.com/content/3Mc0aUdLmACiQSYCYfRCBaxkm4Y/aws-community-builders-speed-run-2-winners">Article recognized as Tier 1 (top 10 of 130) in an AWS Community Builders writing contest (CB Speed Run 2)</a></sub><br>
 <sub><a href="https://github.com/ikenyal/brownout">Repo</a> · <a href="https://d3u5pnxb6mo4pr.cloudfront.net/">Demo</a> · <a href="https://youtu.be/vdDsHZdrnAI">Video</a> · <a href="https://builder.aws.com/project/3LTPNT7Xv23bBrmWVM6biX0sjev/brownout-an-ai-agent-that-makes-a-city-website-lighter-as-a-disaster-gets-worse">Builder Center</a> · <a href="https://builder.aws.com/content/3MFOOYp749rNC6I3z7hCrpABPRN/when-a-flood-alert-is-issued-serve-one-small-emergency-page-on-every-url-cloudfront-keyvaluestore-a-template-and-an-ai-agent-kept-off-the-critical-path">Article</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://youtu.be/e_NYVXOEmB8"><img src="https://img.youtube.com/vi/e_NYVXOEmB8/mqdefault.jpg" width="100%" alt="Ping Guessr"></a><br>
 <b><a href="https://github.com/ikenyal/ping-guessr">Ping Guessr</a></b><br>
@@ -82,6 +89,8 @@ Guess which AWS Region is behind a ping time — a map made of milliseconds.<br>
 An agent that tells you whether you can post your challenge entry right now — in your time zone.<br>
 <sub><a href="https://github.com/ikenyal/open-yet">Repo</a> · <a href="https://youtu.be/T8Q7sD_7cb0">Video</a> · <a href="https://builder.aws.com/project/3L5RyY26ZApKozqF0h17bdePVzu/wait-is-it-open-yet-my-agents-new-reminder-was-an-hour-early-so-i-took-the-clock-away-from-it">Builder Center</a> · <a href="https://builder.aws.com/content/3KRsW9OLGmvEMpEBrSQeDvLw7AH/open-yet-an-agent-that-tells-you-whether-you-can-post-your-challenge-entry-right-now">Article</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://youtu.be/24JUh9kNzmo"><img src="https://img.youtube.com/vi/24JUh9kNzmo/mqdefault.jpg" width="100%" alt="Countersign"></a><br>
 <b><a href="https://github.com/ikenyal/countersign">Countersign</a></b><br>
@@ -89,8 +98,6 @@ An agent that tells you whether you can post your challenge entry right now — 
 Two agents settle the routine agreements. Humans countersign only the ones that matter.<br>
 <sub><a href="https://github.com/ikenyal/countersign">Repo</a> · <a href="https://youtu.be/24JUh9kNzmo">Video</a> · <a href="https://builder.aws.com/project/3KoFdx3v9KsrgiT719i93lqIVwn/countersign-agents-settle-the-routine-agreements-humans-sign-only-the-ones-that-matter">Builder Center</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/user-attachments/assets/92164e01-4900-41c5-9e3d-b172938489fb"><img src="assets/ctxpack.svg" width="100%" alt="ctxpack"></a><br>
 <b><a href="https://github.com/ikenyal/ctxpack">ctxpack</a></b><br>
@@ -106,7 +113,6 @@ Picks which files an AI agent loads within a token budget. A bigger budget never
 The CLI said yes, the API said no.<br>
 <sub><a href="https://builder.aws.com/project/3JYtSJfGnxyg7FN1WvHhaBfMeEE/firsthand-the-cli-said-yes-the-api-said-no">Builder Center</a></sub>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 <!-- HACKATHONS:END -->
