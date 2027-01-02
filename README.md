@@ -119,14 +119,14 @@ The CLI said yes, the API said no.<br>
 
 ### Open source contributions
 
-<sub>Merged pull requests outside my own account. Checked daily by GitHub Actions; last changed on <!-- OSS_UPDATED:START -->2027-01-01<!-- OSS_UPDATED:END -->.</sub>
+<sub>Merged pull requests outside my own account. Checked daily by GitHub Actions; last changed on <!-- OSS_UPDATED:START -->2027-01-02<!-- OSS_UPDATED:END -->.</sub>
 
 <!-- OSS:START -->
-**143** merged pull requests across **19** public repositories.
+**146** merged pull requests across **19** public repositories.
 
 | Repository | Merged PRs | Latest |
 | --- | ---: | --- |
-| [aws/cdk-blocks](https://github.com/aws/cdk-blocks) | [53](https://github.com/aws/cdk-blocks/pulls?q=is%3Apr+is%3Amerged+author%3Aikenyal) | [fix(hosting): serve non-gzip REST HEAD from S3 metadata](https://github.com/aws/cdk-blocks/pull/1845) <sub>2026-12-31</sub><br>[fix(bb-secret): preserve schema-backed strings in the local mock](https://github.com/aws/cdk-blocks/pull/844) <sub>2026-12-31</sub><br>[fix(bb-cron-job): wait for the final long-rate deadline](https://github.com/aws/cdk-blocks/pull/688) <sub>2026-12-31</sub> |
+| [aws/cdk-blocks](https://github.com/aws/cdk-blocks) | [56](https://github.com/aws/cdk-blocks/pulls?q=is%3Apr+is%3Amerged+author%3Aikenyal) | [perf(bb-cron-job): reuse the timezone formatter during cron search](https://github.com/aws/cdk-blocks/pull/1659) <sub>2027-01-01</sub><br>[fix(bb-cron-job): reject year restrictions in the local mock](https://github.com/aws/cdk-blocks/pull/686) <sub>2027-01-01</sub><br>[test(create-blocks-app): guard Amplify auth runtime config](https://github.com/aws/cdk-blocks/pull/233) <sub>2027-01-01</sub> |
 | [strands-agents/harness-sdk](https://github.com/strands-agents/harness-sdk) | [4](https://github.com/strands-agents/harness-sdk/pulls?q=is%3Apr+is%3Amerged+author%3Aikenyal) | [refactor(graph): use tool registry removal for child cleanup](https://github.com/strands-agents/harness-sdk/pull/5661) <sub>2026-12-10</sub><br>[fix(bash): preserve UTF-8 across output chunk boundaries](https://github.com/strands-agents/harness-sdk/pull/5067) <sub>2026-11-18</sub><br>[feat(tools): add Python tool registry removal](https://github.com/strands-agents/harness-sdk/pull/5444) <sub>2026-10-26</sub> |
 | [strands-agents/shell](https://github.com/strands-agents/shell) | [4](https://github.com/strands-agents/shell/pulls?q=is%3Apr+is%3Amerged+author%3Aikenyal) | [fix(rmdir): continue after a failed operand](https://github.com/strands-agents/shell/pull/435) <sub>2026-12-10</sub><br>[fix(curl): follow protocol-relative redirects](https://github.com/strands-agents/shell/pull/144) <sub>2026-11-21</sub><br>[fix(tail): avoid preallocating from the requested line count](https://github.com/strands-agents/shell/pull/319) <sub>2026-11-19</sub> |
 | [aws-amplifygen3/amplifygen3](https://github.com/aws-amplifygen3/amplifygen3) | [12](https://github.com/aws-amplifygen3/amplifygen3/pulls?q=is%3Apr+is%3Amerged+author%3Aikenyal) | [fix(nuxt): place public output under the app base](https://github.com/aws-amplifygen3/amplifygen3/pull/161) <sub>2026-12-18</sub><br>[fix(sveltekit): cancel response streams on client disconnect](https://github.com/aws-amplifygen3/amplifygen3/pull/148) <sub>2026-12-18</sub><br>[fix(sdk): preserve HTTP response semantics in error normalization](https://github.com/aws-amplifygen3/amplifygen3/pull/131) <sub>2026-12-08</sub> |
